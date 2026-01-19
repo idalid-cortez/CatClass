@@ -21,10 +21,7 @@ public class CatClass {
         // Se llama igual que la clase porque así Java sabe que es un constructor, no un método normal
         // Recibe un parámetro entero (int) que indica el número de espacio que queremos asignar al gato
 
-        this.catSpaceNumber = catSpaceNumber; 
-        // Asigna el valor del parámetro al atributo del objeto que se está creando
-        // 'this.catSpaceNumber' se refiere al atributo de la clase
-        // 'catSpaceNumber' (sin this) se refiere al parámetro recibido por el constructor
+        setCatSpaceNumber(catSpaceNumber); //Llamada al setter para validar datos de entrada.
     }
 
     // Método getter: permite leer el número de espacio del gato
